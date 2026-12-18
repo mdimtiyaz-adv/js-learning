@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>functions</title>
+  </head>
+  <body>
+    <h2>rock paper scessiors</h2>
+    <button onclick="finalResult('rock')">Rock</button>
+    <button onclick="finalResult('paper')">Paper</button>
+    <button onclick="finalResult('scessior')">scessior</button>
+    <script>
+      function rockPaper() {
+        let computerMove = "";
+        let randomNumber1 = Math.random();
+
+        if (randomNumber1 >= 0 && randomNumber1 < 1 / 3) {
+          computerMove = "rock";
+        } else if (randomNumber1 >= 1 / 3 && randomNumber1 < 2 / 3) {
+          computerMove = "paper";
+        } else {
+          computerMove = "scessior";
+        }
+        return computerMove;
+      }
+      function finalResult(playerChoice) {
+        const computerMove = rockPaper();
+        let result = "";
+        if (playerChoice === "rock") {
+          if (computerMove === "rock") {
+            result = "tie";
+          } else if (computerMove === "scessior") {
+            result = "you win";
+          } else if (computerMove === "paper") {
+            result = "you lose";
+          }
+        } else if (playerChoice === "paper") {
+          if (computerMove === "rock") {
+            result = "you win";
+          } else if (computerMove === "scessior") {
+            result = "you lose";
+          } else if (computerMove === "paper") {
+            result = "tie";
+          }
+        } else if (playerChoice === "scessior") {
+          if (computerMove === "rock") {
+            result = "you lose";
+          } else if (computerMove === "scessior") {
+            result = "tie";
+          } else if (computerMove === "paper") {
+            result = "you win";
+          }
+        }
+        alert(
+          `you choosed ${playerChoice}. computer choosed ${computerMove}.${result}`,
+        );
+      }
+    </script>
+  </body>
+</html>
