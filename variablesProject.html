@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>card quantity</title>
+    <style>
+      button {
+        padding: 0.2rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>Cart Quantity</h2>
+    <button
+      class="show-quantity"
+      onclick="console.log('cart quantity:' + cartQuantity)"
+    >
+      show quantity
+    </button>
+    <button
+      class="add-cart"
+      onclick="
+        cartQuantity = cartQuantity + 1;
+        console.log('cartQuantity:' + cartQuantity);
+      "
+    >
+      Add cart
+    </button>
+    <button
+      class="increaseBytwo"
+      onclick="
+        cartQuantity = cartQuantity + 2;
+        console.log('cartQuantity:' + cartQuantity);
+      "
+    >
+      +2
+    </button>
+    <button
+      class="increaseBythree"
+      onclick="
+        cartQuantity = cartQuantity + 3;
+        console.log('cartQuantity:' + cartQuantity);
+      "
+    >
+      +3
+    </button>
+    <button
+      class="reset-card"
+      onclick="
+        cartQuantity = 0;
+        console.log('cartQuantity:' + cartQuantity);
+      "
+    >
+      Reset Cart
+    </button>
+    <script>
+      let cartQuantity = 0;
+    </script>
+  </body>
+</html>
